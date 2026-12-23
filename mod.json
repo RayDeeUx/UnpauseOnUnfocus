@@ -8,7 +8,7 @@
     "version": "v1.0.7",
     "developer": "RayDeeUx",
     "description": "The macOS counterpart to Alphalaneous' \"Pause on Unfocus\" mod.",
-    "repository": "https://github.com/RayDeeUx/UnpauseOnUnfocus",
+    "repository": "https://codeberg.org/RayDeeUx/UnpauseOnUnfocus",
     "settings": {
         "enabled": {
             "name": "Enabled",
